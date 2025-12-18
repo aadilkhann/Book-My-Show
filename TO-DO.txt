@@ -1,0 +1,39 @@
+Phase 1 - Make it Complete
+✅ Add missing classes (Movie, 
+Booking
+, PaymentService)
+✅ Fix compilation errors
+✅ Create a working demo in 
+Main.java
+Phase 2 - Apply SOLID
+✅ Extract SeatLockService (Single Responsibility)
+✅ Create PaymentService interface (Dependency Inversion)
+✅ Add custom exceptions instead of generic Exception
+Phase 3 - Add Features
+✅ Implement seat hold timeout (10 minutes)
+✅ Add booking cancellation
+✅ Calculate total price based on seat types
+✅ Add search functionality (by city, movie, date)
+💡 Machine Coding Tips
+For your next implementations:
+
+Start with a checklist:
+ All entities identified
+ Code compiles
+ Demo/Main class works
+ Handles concurrency
+ Has basic validation
+Time management (for 90-min rounds):
+0-15 min: Design & discuss with interviewer
+15-60 min: Core implementation
+60-75 min: Demo & testing
+75-90 min: Handle edge cases
+Always make it runnable:
+Interviewers want to see working code
+Better to have simple working code than complex broken code
+🎓 Final Verdict
+For a base-level implementation, this is a good start! You understand:
+
+✅ Domain modeling
+✅ Concurrency challenges
+✅ Service layer separation
